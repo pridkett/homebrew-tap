@@ -8,25 +8,25 @@ class Slidepack < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pridkett/slidepack/releases/download/v0.1.0/slidepack_0.1.0_darwin_arm64.tar.gz"
-      sha256 "e3cd6da0b43608f681abbc93ca4f1ec9f7bfa5353442698ba0031b329153c8d8"
+      url "https://github.com/pridkett/slidepack/releases/download/v0.2.0/slidepack_0.2.0_darwin_arm64.tar.gz"
+      sha256 "28711b1f1fac7a727870a76fade9b07f0d950566e431c5622ee66c274f11545a"
     end
 
     on_intel do
-      url "https://github.com/pridkett/slidepack/releases/download/v0.1.0/slidepack_0.1.0_darwin_amd64.tar.gz"
-      sha256 "2348166e2d209387a7a54481d7e36048f54d0a03b48fc0153e748015ca067ffa"
+      url "https://github.com/pridkett/slidepack/releases/download/v0.2.0/slidepack_0.2.0_darwin_amd64.tar.gz"
+      sha256 "fc5cfddc78ac3e8ca888714e3f745f926a651dede0134dc6f194332bfa66fc42"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pridkett/slidepack/releases/download/v0.1.0/slidepack_0.1.0_linux_arm64.tar.gz"
-      sha256 "1fddadf784850540e0c58b1e91bcce3352c929b8b950ea57423e80e347c12c77"
+      url "https://github.com/pridkett/slidepack/releases/download/v0.2.0/slidepack_0.2.0_linux_arm64.tar.gz"
+      sha256 "db296eedddd55fd0ead04dc24aca3c97f51f11840b7f10732f0f787d27d72a96"
     end
 
     on_intel do
-      url "https://github.com/pridkett/slidepack/releases/download/v0.1.0/slidepack_0.1.0_linux_amd64.tar.gz"
-      sha256 "b050ed010c9d66cf254238a2efca490bb9e68a7d7ee3d076643e7bfa861fafb8"
+      url "https://github.com/pridkett/slidepack/releases/download/v0.2.0/slidepack_0.2.0_linux_amd64.tar.gz"
+      sha256 "5bc79bab43f2ddf173d2fab6353c588d088df1fa66f39cc1d1537c8f354265a1"
     end
   end
 
