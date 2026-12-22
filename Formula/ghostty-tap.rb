@@ -18,8 +18,8 @@ end
 class GhosttyTap < Formula
   desc "Fork of the Ghostty terminal that plays Terminal Audio Protocol sound"
   homepage "https://github.com/pridkett/ghostty"
-  url "https://github.com/pridkett/ghostty/archive/refs/tags/tap-v0.1.1.tar.gz"
-  sha256 "7e3d952cd869aabf9e5c47ae20935dab47fa14dce664639f92aecaaee0eff4a8"
+  url "https://github.com/pridkett/ghostty/archive/refs/tags/tap-v0.2.0.tar.gz"
+  sha256 "124dddea8792f667a567e5e0c1df7b0c49be12475c47f4ff48f1c46fe6491f5c"
   license "MIT"
   head "https://github.com/pridkett/ghostty.git", branch: "tap-audio"
 
